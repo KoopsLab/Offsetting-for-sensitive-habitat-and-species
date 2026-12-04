@@ -54,7 +54,7 @@ scales (v1.4.1)
 
 Citation:
 
-If you use this repository, please cite: Brook, M.E., van der Lee, A.S., Lamothe, K.A., Drake, DAR, and Koops, M.A. in review. Early implementation reduces offsetting risk, even for sensitive habitats and species.
+If you use this repository, please cite: Brook, M.E., A.S. van der Lee, K.A. Lamothe, D.A.R. Drake and M.A. Koops. 2027. Early implementation reduces offsetting risk, even for sensitive habitats and species. Biological Conservation 325: 112242.
 
 Contact:
 
