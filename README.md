@@ -4,7 +4,7 @@ R code for "Early implementation reduces offsetting risk, even for sensitive hab
 
 This repository contains data and R code associated with the article:
 
-Brook et al. (2027) Early implementation reduces offsetting risk, even for sensitive habitats and species. Biological Conservation. DOI:
+Brook, M.E., A.S. van der Lee, K.A. Lamothe, D.A.R. Drake and M.A. Koops. 2027. Early implementation reduces offsetting risk, even for sensitive habitats and species. Biological Conservation 325: 112242. DOI:
 
 Repository Contents:
 
